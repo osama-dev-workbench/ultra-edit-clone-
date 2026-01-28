@@ -1,0 +1,705 @@
+<!-- <div class="icon">
+        <img src="down-arrow.png" alt="Down arrow" width="12">
+      </div> -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Css Navbar</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap");
+
+      @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+      .logo-text {
+        font-family: "Oswald", sans-serif;
+        font-size: large;
+        color: rgb(0, 0, 0);
+        font-weight: light;
+      }
+
+      .logo img {
+        border-radius: 50px;
+        margin: 4px;
+        padding: 5px;
+      }
+
+      nav {
+        height: 90px;
+        display: flex;
+        flex-direction: row;
+        gap: 150px;
+        padding: 0px 20px;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        position: relative;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+      }
+
+      nav ul li a {
+        color: rgb(0, 0, 0);
+        text-decoration: none;
+      }
+
+      nav ul li {
+        list-style: none;
+      }
+
+      ul {
+        display: flex;
+        gap: 18px;
+        left: -30px;
+        position: relative;
+      }
+
+      a.box span img {
+        vertical-align: middle;
+      }
+
+      a.box {
+        font-family: "Outfit", sans-serif;
+        font-size: large;
+        font-weight: lighter;
+      }
+
+      .right-side {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        margin-right: 15px;
+      }
+
+      .right-side button {
+        padding: 10px 20px;
+        font-weight: bold;
+        border: 3px solid black;
+        border-radius: 4px;
+      }
+
+      .icon img {
+        margin-right: 2px;
+      }
+
+      .icon span {
+        font-family: "Outfit", sans-serif;
+        font-size: medium;
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: 90px;
+      }
+
+      .hero-section {
+        width: 80vw;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin-bottom: 40px;
+      }
+
+      .reviews h1 {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 400;
+        font-size: 40px;
+      }
+
+      .reviews {
+        display: flex;
+        gap: 25px;
+        padding: 10px;
+        align-items: center;
+        margin-bottom: 10px;
+      }
+
+      .hero-section h2 {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 400;
+        text-align: center;
+        font-size: 25px;
+      }
+
+      .hero-section button {
+        padding: 10px 20px;
+        background-color: rgb(36, 172, 196);
+        font-weight: bolder;
+        font-size: 13px;
+        text-transform: uppercase;
+        border-radius: 5px;
+        border-style: hidden;
+        height: 50px;
+      }
+
+      .bold {
+        font-weight: bold;
+      }
+
+      section {
+        display: flex;
+        text-align: left;
+        flex-direction: column;
+        gap: 10px;
+        width: 70vw;
+      }
+
+      .header {
+        font-family: "Outfit", sans-serif;
+        display: flex;
+        align-items: center;
+        padding: 20px 0px;
+      }
+
+      .header h3 {
+        font-weight: lighter;
+        font-size: 30px;
+      }
+
+      .header h3 span {
+        font-size: 15px;
+      }
+
+      .download-section {
+        margin-bottom: 40px;
+      }
+
+      .card {
+        display: flex;
+        flex-direction: column;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 400;
+        width: 20vw;
+        height: auto;
+        align-items: center;
+        overflow-wrap: anywhere;
+        border-radius: 10px;
+        background-color: rgba(238, 238, 238, 0.477);
+        padding: 10px;
+      }
+
+      .card h4 {
+        font-size: 20px;
+        margin-bottom: 50px;
+        margin-top: 15px;
+      }
+      .card button {
+        padding: 10px 10px;
+        border-radius: 5px;
+        font-size: 12px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: bold;
+        border-style: hidden;
+        background-color: rgb(112, 221, 93);
+      }
+
+      .card span {
+        font-size: 12px;
+        margin-top: 8px;
+      }
+
+      .card p {
+        font-size: 7px;
+        text-align: center;
+        margin: 5px 0px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      .newsletter {
+        background-color: rgb(20, 19, 19);
+        width: 100vw;
+        height: auto;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 80px;
+      }
+
+      .head {
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        margin-top: 20px;
+        position: relative;
+        gap: 70px;
+        margin-top: 50px;
+      }
+
+      .top {
+        text-align: center;
+        width: 30vw;
+        position: relative;
+        top: 100px;
+      }
+
+      .form {
+        background-color: white;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 20px;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+      }
+      form button {
+        padding: 20px 20px;
+        background-color: #00b6d1;
+        width: 290px;
+        border-radius: 10px;
+        color: white;
+        background-color: #00b6d1;
+        border-style: none;
+        font-size: 15px;
+        text-transform: uppercase;
+        font-weight: bold;
+      }
+
+      form input {
+        width: 250px;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+      }
+      .form h3 {
+        color: #00b6d1;
+        font-family: "Montserrat", sans-serif;
+        font-weight: normal;
+      }
+
+      .form h5 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 10px;
+        font-weight: normal;
+        color: white;
+      }
+
+      .head h2 {
+        font-family: "Montserrat", sans-serif;
+        margin-bottom: 10px;
+        color: white;
+      }
+
+      .head p {
+        font-family: "Montserrat", sans-serif;
+        color: white;
+      }
+
+      .text {
+        width: 70vw;
+        color: white;
+        font-family: "Montserrat", sans-serif;
+        line-height: 40px;
+        margin-bottom: 60px;
+      }
+
+      .text span a {
+        color: #00b6d1;
+        text-decoration: none;
+      }
+
+      footer {
+        width: 100vw;
+        display: flex;
+        justify-items: center;
+        padding: 80px 70px;
+        font-family: "Montserrat", sans-serif;
+        box-sizing: border-box;
+      }
+
+      footer ul li {
+        list-style: none;
+        line-height: 4px;
+        font-size: 12px;
+      }
+
+      footer ul li a {
+        text-decoration: none;
+        color: black;
+      }
+
+      footer ul li a:hover {
+        color: #00b6d1;
+      }
+
+      footer h4 {
+        margin-bottom: 30px;
+      }
+
+      footer ul {
+        display: flex;
+        flex-direction: column;
+        margin-left: 30px;
+      }
+
+      footer .col1,
+      footer .col2,
+      footer .col3,
+      footer .col4,
+      footer .col5 {
+        box-sizing: border-box;
+        padding: 0px 15px;
+        width: 20vw;
+      }
+
+      .footer button {
+        padding: 15px 15px;
+        background-color: #00b6d1;
+        width: 200px;
+        border-radius: 10px;
+        color: white;
+        background-color: #00b6d1;
+        border-style: none;
+        font-size: 10px;
+        text-transform: uppercase;
+        font-weight: bold;
+      }
+
+      button:hover {
+        background-color: white;
+        color: #00b6d1;
+        border: 2px solid black;
+        transition-duration: 0.5s;
+      }
+
+      .footer input {
+        width: 180px;
+        padding: 10px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+      }
+
+      footer .col5 form {
+        margin-left: -50px;
+      }
+
+      .col5 {
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .col5 p {
+        font-size: 12px;
+        margin-top: -10px;
+        line-height: 20px;
+      }
+
+      .footer-end {
+        width: 100vw;
+        display: flex;
+        padding: 20px;
+        box-sizing: border-box;
+        margin-top: -90px;
+        align-items: center;
+        justify-content: center;
+        gap: 350px;
+        margin-bottom: 50px;
+      }
+
+      .img p {
+        font-family: "Montserrat", sans-serif;
+        font-size: 10px;
+      }
+
+      body {
+        /* background-color: black; */
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <img src="Frame-1-2.png" width="150" alt="" />
+        </div>
+
+        <ul>
+          <li>
+            <a href="index.html" class="box"
+              >Products
+              <span><img src="down-arrow.png" width="12" alt="" /></span
+            ></a>
+          </li>
+          <li>
+            <a href="index.html" class="box"
+              >Pricing
+              <span><img src="down-arrow.png" width="12" alt="" /></span
+            ></a>
+          </li>
+          <li>
+            <a href="index.html" class="box"
+              >Resources
+              <span><img src="down-arrow.png" width="12" alt="" /></span
+            ></a>
+          </li>
+          <li>
+            <a href="index.html" class="box"
+              >Our Company
+              <span><img src="down-arrow.png" width="12" alt="" /></span
+            ></a>
+          </li>
+        </ul>
+
+        <div class="right-side">
+          <button>BUY NOW</button>
+
+          <div class="icon">
+            <img src="globe_3936475.png" alt="globe icon" width="12" />
+            <span>English</span>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="hero-section">
+        <div class="reviews">
+          <h1>Download <span class="bold">UltraEdit</span> for Windows</h1>
+          <span><img src="Reviews.png" alt="" /></span>
+        </div>
+        <h2>
+          Download and try UltraEdit before you buy it! This download includes
+          the full Windows version of the text editor.
+        </h2>
+        <button>Download Mac or Linux version</button>
+      </div>
+      <section>
+        <div class="header">
+          <div class="img">
+            <img src="Screenshot 2025-08-18 172028.png" width="80" alt="" />
+          </div>
+          <h3>
+            Download UltraEdit
+            <span>v2025.0.0.39 (released 2025-08-06) | Latest changes</span>
+          </h3>
+        </div>
+
+        <div class="download-section">
+          <div class="grid">
+            <div class="card">
+              <h4>English</h4>
+              <button>Download 64-bit</button>
+              <span> SHA256 </span>
+              <p>
+                FC88DD0B44CF0A7DE31AE2C413D145E351ACCA7A6E7DF4A44BC4A34E
+                <br />5184378E
+              </p>
+            </div>
+
+            <div class="card">
+              <h4>日本</h4>
+              <button>Download 64-bit</button>
+              <span> SHA256 </span>
+              <p>
+                FC88DD0B44CF0A7DE31AE2C413D145E351ACCA7A6E7DF4A44BC4A34E
+                <br />5184378E
+              </p>
+            </div>
+
+            <div class="card">
+              <h4>Deutsch</h4>
+              <button>Download 64-bit</button>
+              <span> SHA256 </span>
+              <p>
+                FC88DD0B44CF0A7DE31AE2C413D145E351ACCA7A6E7DF4A44BC4A34E
+                <br />5184378E
+              </p>
+            </div>
+
+            <div class="card">
+              <h4>Italiano</h4>
+              <button>Download 64-bit</button>
+              <span> SHA256 </span>
+              <p>
+                FC88DD0B44CF0A7DE31AE2C413D145E351ACCA7A6E7DF4A44BC4A34E
+                <br />5184378E
+              </p>
+            </div>
+
+            <div class="card">
+              <h4>Español</h4>
+              <button>Download 64-bit</button>
+              <span> SHA256 </span>
+              <p>
+                FC88DD0B44CF0A7DE31AE2C413D145E351ACCA7A6E7DF4A44BC4A34E
+                <br />5184378E
+              </p>
+            </div>
+
+            <div class="card">
+              <h4>français</h4>
+              <button>Download 64-bit</button>
+              <span> SHA256 </span>
+              <p>
+                FC88DD0B44CF0A7DE31AE2C413D145E351ACCA7A6E7DF4A44BC4A34E
+                <br />5184378E
+              </p>
+            </div>
+
+            <div class="card">
+              <h4>Português brasileiro</h4>
+              <button>Download 64-bit</button>
+              <span> SHA256 </span>
+              <p>
+                FC88DD0B44CF0A7DE31AE2C413D145E351ACCA7A6E7DF4A44BC4A34E
+                <br />5184378E
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div class="head">
+          <div class="top">
+            <h2>Join the UltraEdit newsletter</h2>
+            <p>
+              Sign up for our newsletter and receive emails for the latest news,
+              blogs, and special deals on UltraEdit.
+            </p>
+          </div>
+
+          <div class="form">
+            <h3>Subscribe to our emails</h3>
+            <h5>Enter email address</h5>
+            <form action="subscribe" method="post">
+              <input type="email" id="email" name="email" required />
+
+              <button>sign up</button>
+            </form>
+          </div>
+        </div>
+        <div class="text">
+          <h3>EXE or MSI?</h3>
+          <p>
+            The EXE builds of our products are the preferred download for most
+            of our users, running Windows 10 and later.
+          </p>
+          <p>
+            We make MSI builds available for bulk or silent deployments (command
+            line, GPO, SCCM, etc.)
+            <span><a href="#">Get the UltraEdit MSI installer.</a></span>
+          </p>
+
+          <h3>Free trial period</h3>
+          <p>
+            This application comes with a free, fully functional 30 day trial
+            period. After the trial period expires, you must
+            <span><a href="#">purchase a license</a></span>
+            to continue using it.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="col1">
+        <h4>What’s your language?</h4>
+        <ul>
+          <li><a href="#">Code editor (General)</a></li>
+          <li><a href="#">Text editor</a></li>
+          <li><a href="#">Hex/Binary</a></li>
+          <li><a href="#">HTML</a></li>
+          <li><a href="#">CSS</a></li>
+          <li><a href="#">Unix shell scripts</a></li>
+          <li><a href="#">PL/SQL</a></li>
+          <li><a href="#">EDI</a></li>
+          <li><a href="#">C++</a></li>
+          <li><a href="#">PHP</a></li>
+          <li><a href="#">XML</a></li>
+          <li><a href="#">Markdown</a></li>
+          <li><a href="#">SAS</a></li>
+          <li><a href="#">Visual Basic (VB)</a></li>
+        </ul>
+      </div>
+      <div class="col2">
+        <h4>What do you need to do?</h4>
+        <ul>
+          <li><a href="#">Edit large text files </a></li>
+          <li><a href="#">Use secure and compliant software </a></li>
+          <li><a href="#">Work with unique languages</a></li>
+          <li><a href="#">Edit hex and binary files </a></li>
+          <li><a href="#">Reformat XML/JSON files </a></li>
+          <li><a href="#">Find and replace operations </a></li>
+          <li><a href="#">Edit via columns/blocks </a></li>
+        </ul>
+      </div>
+      <div class="col3">
+        <h4>What type of user are you?</h4>
+        <ul>
+          <li><a href="#">Programmer / Developer </a></li>
+          <li><a href="#">Web Developer </a></li>
+          <li><a href="#">Database Manager </a></li>
+          <li><a href="#">System Administrator </a></li>
+          <li><a href="#">Technical Writer </a></li>
+          <li><a href="#">Editor / Publisher </a></li>
+          <li><a href="#">Medical / Pharmaceutical </a></li>
+        </ul>
+      </div>
+      <div class="col4">
+        <h4>General</h4>
+        <ul>
+          <li><a href="#">Contact </a></li>
+          <li><a href="#">License Agreement (EULA) </a></li>
+          <li><a href="#">End of Life Policy </a></li>
+          <li><a href="#">Libraries and Patents </a></li>
+          <li><a href="#">Information Policy </a></li>
+          <li><a href="#">Privacy Policy </a></li>
+          <li><a href="#">Uninstall Instructions </a></li>
+        </ul>
+      </div>
+      <div class="col5">
+        <h4>Subscribe to Newsletter</h4>
+        <p>Get the latest news on new releases, event, and developments.</p>
+        <form action="subscribe" class="footer">
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter email address"
+          />
+          <button>subscribe</button>
+        </form>
+      </div>
+    </footer>
+    <div class="footer-end">
+      <div class="img">
+        <img src="Frame-1-2.png" alt="logo" width="150" />
+        <p>&copy;2025 UltraEdit. All rights reserved</p>
+      </div>
+      <div class="icons">
+        <img src="icons/facebook_4138166.png" alt="facebook" width="30" />
+        <img src="icons/instagram_4138164.png" alt="instagram" width="30" />
+        <img src="icons/linked-logo_4902396.png" alt="" width="30" />
+        <img src="icons/play_10110362.png" alt="" width="30" />
+        <img src="icons/twitter_3670279.png" alt="" width="30" />
+        <img src="icons/social_12942565.png" alt="" width="30" />
+      </div>
+    </div>
+  </body>
+</html>
